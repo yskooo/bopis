@@ -71,3 +71,7 @@ Thumbs.db
 /rep.js
 /inject.js
 /replacement.txt
+
+# Microsoft Office temporary lock files
+~$*
+*.tmp
